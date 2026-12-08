@@ -1,0 +1,4 @@
+segment,customers,avg_recency_days,avg_frequency,total_revenue,avg_monetary,recommended_campaign
+Hibernating,5,141.4,1.4,22850.0,4570.0,Low-cost re-engagement nudge or preference check-in
+Champions,1,10.0,3.0,13600.0,13600.0,"VIP early access, loyalty rewards, referral bonuses"
+Loyal,1,149.0,2.0,8700.0,8700.0,"Bundle offers, tier upgrades, bonus points on repeat orders"
